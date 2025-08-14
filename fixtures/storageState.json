@@ -1,0 +1,210 @@
+{
+  "cookies": [
+    {
+      "name": "_gid",
+      "value": "GA1.2.1992986704.1753967385",
+      "domain": ".reqres.in",
+      "path": "/",
+      "expires": 1754121758,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "loom_anon_comment",
+      "value": "74ed85b5e4b3478098916ce01f384954",
+      "domain": ".loom.com",
+      "path": "/",
+      "expires": 1788527385.165718,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://reqres.in",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "ajs_anonymous_id",
+      "value": "%2286705919-0d09-422a-9cc5-25eecfc8e3bd%22",
+      "domain": ".loom.com",
+      "path": "/",
+      "expires": 1788527385.165793,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://reqres.in",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "loom_referral_video",
+      "value": "2bda7ee0476f48fa9d0095ac8cb31d1e",
+      "domain": ".www.loom.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://reqres.in",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "__cf_bm",
+      "value": "HgC.XXT3BP.ccVGvFKoBlklBCU0yCeT.Ng0qzxsoCfM-1754035356-1.0.1.1-EJ_Kfscskmnv8E5GcQQhpx8jw0TxlsahyBsblUjE2ja7P7Av.RwOqP8.PT2REak.VdvOmJamRgJkhY.Vm4qKCJkWQfAmPEhuLBQq0nc0.3M",
+      "domain": ".codesandbox.io",
+      "path": "/",
+      "expires": 1754037157.325155,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_cfuvid",
+      "value": "XD4Pm11WxDc9AMCyixnXqkyugd3h1qUvyktqqB2uEes-1754035356600-0.0.1.1-604800000",
+      "domain": ".codesandbox.io",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "cf_clearance",
+      "value": "bwQvbGM_MuOcX_Urp.7O7ufyJDMlAuU9I4GBrlZs2Ew-1754035357-1.2.1.1-FhtnbQnzQLM34qW0dPTXjAujNHaxkXi6S8wxndObcaeikYM5xjACjk0ecObDMX29zFjvF9t3uctxce0PA5tuzCCwDLm.Cvd0hmIssg0S4UoO5Xf0EvEdOx7pP81uKf5yelRwygl2.6SiYscGGBc.agVMyh94hoN16Ci6pR1Lrx1bGTlMZ5m.s6BUSOfJD0rpXl4VMGNA0Nzt7QxABViGpZ4S03IXf2UjuiEw0sm8LUU",
+      "domain": ".codesandbox.io",
+      "path": "/",
+      "expires": 1785571358.116939,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://reqres.in",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.2.494031502.1753967385",
+      "domain": ".reqres.in",
+      "path": "/",
+      "expires": 1788595358.988118,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gat",
+      "value": "1",
+      "domain": ".reqres.in",
+      "path": "/",
+      "expires": 1754035418,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gat_gtag_UA_174008107_1",
+      "value": "1",
+      "domain": ".reqres.in",
+      "path": "/",
+      "expires": 1754035418,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_WSM10MMEKC",
+      "value": "GS2.2.s1754035359$o2$g0$t1754035359$j60$l0$h0",
+      "domain": ".reqres.in",
+      "path": "/",
+      "expires": 1788595359.875377,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_CESXN06JTW",
+      "value": "GS2.1.s1754035357$o2$g0$t1754035359$j58$l0$h0",
+      "domain": ".reqres.in",
+      "path": "/",
+      "expires": 1788595359.925585,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://reqres.in",
+      "localStorage": [
+        {
+          "name": "authToken",
+          "value": "QpwL5tke4Pnpja7X4"
+        },
+        {
+          "name": "userEmail",
+          "value": "eve.holt@reqres.in"
+        },
+        {
+          "name": "loginTime",
+          "value": "2025-08-01T08:02:39.921Z"
+        }
+      ]
+    },
+    {
+      "origin": "https://codesandbox.io",
+      "localStorage": [
+        {
+          "name": "AMP_unsent_a205ed9b06",
+          "value": "[{\"device_id\":\"ccd0e106-e2c9-466f-8ffe-eee86fac8915\",\"session_id\":1753967385570,\"time\":1753967385570,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"e5c32185-ce27-469a-bdc5-d1d44f7cb4c3\",\"event_type\":\"session_start\",\"event_id\":0,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"},{\"device_id\":\"ccd0e106-e2c9-466f-8ffe-eee86fac8915\",\"session_id\":1753967385570,\"time\":1753967385642,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"4f96435b-0293-4254-9aa6-0b773efd314d\",\"event_type\":\"$identify\",\"user_properties\":{\"$setOnce\":{\"signed_in\":false}},\"event_id\":1,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"},{\"device_id\":\"08148a13-1676-4358-b9e2-4525786ff320\",\"session_id\":1753967454569,\"time\":1753967454569,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"32783f33-926b-4635-aeaa-15df71915fde\",\"event_type\":\"session_start\",\"event_id\":0,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"},{\"device_id\":\"08148a13-1676-4358-b9e2-4525786ff320\",\"session_id\":1753967454569,\"time\":1753967454592,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"e304e73a-00d2-4847-964e-497a0f78f370\",\"event_type\":\"$identify\",\"user_properties\":{\"$setOnce\":{\"signed_in\":false}},\"event_id\":1,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"},{\"device_id\":\"8833f031-5aef-4a93-b4fe-31078caa3175\",\"session_id\":1753967469334,\"time\":1753967469334,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"9d3254e0-b748-4d66-924b-a1a99235f155\",\"event_type\":\"session_start\",\"event_id\":0,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"},{\"device_id\":\"8833f031-5aef-4a93-b4fe-31078caa3175\",\"session_id\":1753967469334,\"time\":1753967469362,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"fa3e7186-24ce-49a8-af82-2d11b8aac992\",\"event_type\":\"$identify\",\"user_properties\":{\"$setOnce\":{\"signed_in\":false}},\"event_id\":1,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"},{\"device_id\":\"009d4c61-fdea-414b-91d6-9e82a4a74ae7\",\"session_id\":1753967575584,\"time\":1753967575584,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"4a481dbc-781b-4932-bb1e-b8cd77b7685b\",\"event_type\":\"session_start\",\"event_id\":0,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"},{\"device_id\":\"009d4c61-fdea-414b-91d6-9e82a4a74ae7\",\"session_id\":1753967575584,\"time\":1753967575629,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"fd0a0cc6-376f-4092-abfc-b1ab731802d0\",\"event_type\":\"$identify\",\"user_properties\":{\"$setOnce\":{\"signed_in\":false}},\"event_id\":1,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"},{\"device_id\":\"9e6c5e20-ee5e-437e-ba78-0af050e8559b\",\"session_id\":1753967678000,\"time\":1753967678000,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"e4ef227e-685e-40ef-9468-eb9ad53e2469\",\"event_type\":\"session_start\",\"event_id\":0,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"},{\"device_id\":\"9e6c5e20-ee5e-437e-ba78-0af050e8559b\",\"session_id\":1753967678000,\"time\":1753967678057,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"37363117-fad5-49c0-a79d-46d95fc73063\",\"event_type\":\"$identify\",\"user_properties\":{\"$setOnce\":{\"signed_in\":false}},\"event_id\":1,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"},{\"device_id\":\"45582c7c-a89e-411a-ba55-3c5afcf2619d\",\"session_id\":1753967721966,\"time\":1753967721966,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"476b52cd-d8f7-430f-8f94-b1cba9e23355\",\"event_type\":\"session_start\",\"event_id\":0,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"},{\"device_id\":\"45582c7c-a89e-411a-ba55-3c5afcf2619d\",\"session_id\":1753967721966,\"time\":1753967722021,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"151a3c81-b1fc-405a-b7e5-37b2151763a6\",\"event_type\":\"$identify\",\"user_properties\":{\"$setOnce\":{\"signed_in\":false}},\"event_id\":1,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"},{\"device_id\":\"eecb74d7-18bc-4a36-8b55-32bbe284a3e4\",\"session_id\":1754035357779,\"time\":1754035357779,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"177a26bb-935e-414d-906d-ddcecc747f43\",\"event_type\":\"session_start\",\"event_id\":0,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"},{\"device_id\":\"eecb74d7-18bc-4a36-8b55-32bbe284a3e4\",\"session_id\":1754035357779,\"time\":1754035357812,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"41708d3f-6e18-443d-8cc7-9bdce7674a4d\",\"event_type\":\"$identify\",\"user_properties\":{\"$setOnce\":{\"signed_in\":false}},\"event_id\":1,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"}]"
+        },
+        {
+          "name": "__test__",
+          "value": "\ud800"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.loom.com",
+      "localStorage": [
+        {
+          "name": "colorTheme",
+          "value": "\"color-refreshed\""
+        },
+        {
+          "name": "viewer_session_data",
+          "value": "{\"lastUpdatedTimestamp\":1754035358839,\"sessionId\":\"21b8dd5b-0b34-489b-910d-3c3d8e21d8c3\"}"
+        },
+        {
+          "name": "awc.session.id",
+          "value": "1754035359056"
+        },
+        {
+          "name": "persisted-queue:v1:rggRFsCK29LOKVGyTLpt9xoXVhNNXaP6:dest-Segment.io:items",
+          "value": "[{\"id\":\"4dedb08f-b98f-403a-852c-39e3fa7a2c5b\",\"event\":{\"timestamp\":\"2025-07-31T13:10:56.293Z\",\"integrations\":{\"Google Analytics\":true,\"Intercom\":false},\"type\":\"page\",\"properties\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"is_logged_in\":false,\"viewerSessionId\":\"9a7d716e-731a-4ede-aeb3-49d258d628c9\",\"isMobile\":false,\"loomVersionNumeric\":1102,\"tempBulkTestUuid\":\"23c3975e-f71d-40a2-b7d2-f3a5265cea43\",\"name\":\"embed-video\"},\"name\":\"embed-video\",\"context\":{\"page\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}],\"mobile\":false,\"platform\":\"Windows\"},\"locale\":\"en-US\",\"library\":{\"name\":\"analytics.js\",\"version\":\"next-1.81.0\"},\"campaign\":{},\"timezone\":\"Europe/Bucharest\"},\"messageId\":\"ajs-next-1753967456293-574dedb0-8fb9-4f40-ba45-2c39e3fa7a2c\",\"anonymousId\":\"86705919-0d09-422a-9cc5-25eecfc8e3bd\"},\"logs\":[],\"metrics\":[]},{\"id\":\"b08fb98f-403a-452c-b9e3-fa7a2c5b86e8\",\"event\":{\"timestamp\":\"2025-07-31T13:10:56.298Z\",\"integrations\":{\"Google Analytics\":true,\"Intercom\":false},\"event\":\"Video Player MP4 Requested\",\"type\":\"track\",\"properties\":{\"videoId\":\"1e1e-48cc\",\"userAnonId\":\"74ed85b5e4b3478098916ce01f384954\",\"currentTime\":0,\"is_logged_in\":false,\"isMobile\":false,\"loomVersionNumeric\":1102,\"tempBulkTestUuid\":\"236faa3a-5ba9-4339-80f7-88a5651cf113\",\"ajsId\":\"\\\"86705919-0d09-422a-9cc5-25eecfc8e3bd\\\"\"},\"context\":{\"page\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}],\"mobile\":false,\"platform\":\"Windows\"},\"locale\":\"en-US\",\"library\":{\"name\":\"analytics.js\",\"version\":\"next-1.81.0\"},\"campaign\":{},\"timezone\":\"Europe/Bucharest\"},\"messageId\":\"ajs-next-1753967456298-edb08fb9-8f40-4a45-ac39-e3fa7a2c5b86\",\"anonymousId\":\"86705919-0d09-422a-9cc5-25eecfc8e3bd\"},\"logs\":[],\"metrics\":[]},{\"id\":\"a82dd7f9-71d1-4d4a-87ea-df056132b79d\",\"event\":{\"timestamp\":\"2025-07-31T13:11:11.112Z\",\"integrations\":{\"Google Analytics\":true,\"Intercom\":false},\"type\":\"page\",\"properties\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"is_logged_in\":false,\"viewerSessionId\":\"9a7d716e-731a-4ede-aeb3-49d258d628c9\",\"isMobile\":false,\"loomVersionNumeric\":1102,\"tempBulkTestUuid\":\"c6bfa8d1-b075-40cf-a733-4cdd33e9f82e\",\"name\":\"embed-video\"},\"name\":\"embed-video\",\"context\":{\"page\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}],\"mobile\":false,\"platform\":\"Windows\"},\"locale\":\"en-US\",\"library\":{\"name\":\"analytics.js\",\"version\":\"next-1.81.0\"},\"campaign\":{},\"timezone\":\"Europe/Bucharest\"},\"messageId\":\"ajs-next-1753967471112-40a82dd7-f971-41cd-8a87-eadf056132b7\",\"anonymousId\":\"86705919-0d09-422a-9cc5-25eecfc8e3bd\"},\"logs\":[],\"metrics\":[]},{\"id\":\"d7f971d1-cd4a-47ea-9f05-6132b79d7577\",\"event\":{\"timestamp\":\"2025-07-31T13:11:11.115Z\",\"integrations\":{\"Google Analytics\":true,\"Intercom\":false},\"event\":\"Video Player MP4 Requested\",\"type\":\"track\",\"properties\":{\"videoId\":\"18cc-cb04\",\"userAnonId\":\"74ed85b5e4b3478098916ce01f384954\",\"currentTime\":0,\"is_logged_in\":false,\"isMobile\":false,\"loomVersionNumeric\":1102,\"tempBulkTestUuid\":\"b0e2b3ed-c523-4ae1-9ebd-bff252f8bfd0\",\"ajsId\":\"\\\"86705919-0d09-422a-9cc5-25eecfc8e3bd\\\"\"},\"context\":{\"page\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}],\"mobile\":false,\"platform\":\"Windows\"},\"locale\":\"en-US\",\"library\":{\"name\":\"analytics.js\",\"version\":\"next-1.81.0\"},\"campaign\":{},\"timezone\":\"Europe/Bucharest\"},\"messageId\":\"ajs-next-1753967471115-2dd7f971-d1cd-4a87-aadf-056132b79d75\",\"anonymousId\":\"86705919-0d09-422a-9cc5-25eecfc8e3bd\"},\"logs\":[],\"metrics\":[]},{\"id\":\"98ccf4fc-7486-45b6-8ab0-1139bcdf58cc\",\"event\":{\"timestamp\":\"2025-07-31T13:12:57.484Z\",\"integrations\":{\"Google Analytics\":true,\"Intercom\":false},\"event\":\"Video Player MP4 Requested\",\"type\":\"track\",\"properties\":{\"videoId\":\"4b0a-2694\",\"userAnonId\":\"74ed85b5e4b3478098916ce01f384954\",\"currentTime\":0,\"is_logged_in\":false,\"isMobile\":false,\"loomVersionNumeric\":1102,\"tempBulkTestUuid\":\"0a29a0e8-7efd-423d-8585-a6ec64de81ad\",\"ajsId\":\"\\\"86705919-0d09-422a-9cc5-25eecfc8e3bd\\\"\"},\"context\":{\"page\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}],\"mobile\":false,\"platform\":\"Windows\"},\"locale\":\"en-US\",\"library\":{\"name\":\"analytics.js\",\"version\":\"next-1.81.0\"},\"campaign\":{},\"timezone\":\"Europe/Bucharest\"},\"messageId\":\"ajs-next-1753967577484-5c98ccf4-fc74-46c5-b68a-b01139bcdf58\",\"anonymousId\":\"86705919-0d09-422a-9cc5-25eecfc8e3bd\"},\"logs\":[],\"metrics\":[]},{\"id\":\"e35c98cc-f4fc-4486-85b6-8ab01139bcdf\",\"event\":{\"timestamp\":\"2025-07-31T13:12:57.481Z\",\"integrations\":{\"Google Analytics\":true,\"Intercom\":false},\"type\":\"page\",\"properties\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"is_logged_in\":false,\"viewerSessionId\":\"9a7d716e-731a-4ede-aeb3-49d258d628c9\",\"isMobile\":false,\"loomVersionNumeric\":1102,\"tempBulkTestUuid\":\"91215681-48c7-45ad-a64c-a054a7b3e56d\",\"name\":\"embed-video\"},\"name\":\"embed-video\",\"context\":{\"page\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}],\"mobile\":false,\"platform\":\"Windows\"},\"locale\":\"en-US\",\"library\":{\"name\":\"analytics.js\",\"version\":\"next-1.81.0\"},\"campaign\":{},\"timezone\":\"Europe/Bucharest\"},\"messageId\":\"ajs-next-1753967577481-08e35c98-ccf4-4c74-86c5-b68ab01139bc\",\"anonymousId\":\"86705919-0d09-422a-9cc5-25eecfc8e3bd\"},\"logs\":[],\"metrics\":[]},{\"id\":\"4c02eaeb-bc3a-4a83-a8d6-818f17d2839d\",\"event\":{\"timestamp\":\"2025-07-31T13:14:39.921Z\",\"integrations\":{\"Google Analytics\":true,\"Intercom\":false},\"event\":\"Video Player MP4 Requested\",\"type\":\"track\",\"properties\":{\"videoId\":\"5c9b-fb86\",\"userAnonId\":\"74ed85b5e4b3478098916ce01f384954\",\"currentTime\":0,\"is_logged_in\":false,\"isMobile\":false,\"loomVersionNumeric\":1102,\"tempBulkTestUuid\":\"ea42901d-4b32-4359-97a0-bb581cafee04\",\"ajsId\":\"\\\"86705919-0d09-422a-9cc5-25eecfc8e3bd\\\"\"},\"context\":{\"page\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}],\"mobile\":false,\"platform\":\"Windows\"},\"locale\":\"en-US\",\"library\":{\"name\":\"analytics.js\",\"version\":\"next-1.81.0\"},\"campaign\":{},\"timezone\":\"Europe/Bucharest\"},\"messageId\":\"ajs-next-1753967679921-004c02ea-ebbc-4a3a-83a8-d6818f17d283\",\"anonymousId\":\"86705919-0d09-422a-9cc5-25eecfc8e3bd\"},\"logs\":[],\"metrics\":[]},{\"id\":\"c5004c02-eaeb-4c3a-ba83-a8d6818f17d2\",\"event\":{\"timestamp\":\"2025-07-31T13:14:39.918Z\",\"integrations\":{\"Google Analytics\":true,\"Intercom\":false},\"type\":\"page\",\"properties\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"is_logged_in\":false,\"viewerSessionId\":\"9a7d716e-731a-4ede-aeb3-49d258d628c9\",\"isMobile\":false,\"loomVersionNumeric\":1102,\"tempBulkTestUuid\":\"80b8b42e-0483-4e8c-a3b1-8de4ee53b41a\",\"name\":\"embed-video\"},\"name\":\"embed-video\",\"context\":{\"page\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}],\"mobile\":false,\"platform\":\"Windows\"},\"locale\":\"en-US\",\"library\":{\"name\":\"analytics.js\",\"version\":\"next-1.81.0\"},\"campaign\":{},\"timezone\":\"Europe/Bucharest\"},\"messageId\":\"ajs-next-1753967679918-f3c5004c-02ea-4bbc-ba3a-83a8d6818f17\",\"anonymousId\":\"86705919-0d09-422a-9cc5-25eecfc8e3bd\"},\"logs\":[],\"metrics\":[]},{\"id\":\"db749a9c-df42-4693-a9cc-8c825fcdf422\",\"event\":{\"timestamp\":\"2025-07-31T13:15:23.966Z\",\"integrations\":{\"Google Analytics\":true,\"Intercom\":false},\"event\":\"Video Player MP4 Requested\",\"type\":\"track\",\"properties\":{\"videoId\":\"ba39-1709\",\"userAnonId\":\"74ed85b5e4b3478098916ce01f384954\",\"currentTime\":0,\"is_logged_in\":false,\"isMobile\":false,\"loomVersionNumeric\":1102,\"tempBulkTestUuid\":\"0adfb862-48ae-4b28-8697-55ad49fde576\",\"ajsId\":\"\\\"86705919-0d09-422a-9cc5-25eecfc8e3bd\\\"\"},\"context\":{\"page\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}],\"mobile\":false,\"platform\":\"Windows\"},\"locale\":\"en-US\",\"library\":{\"name\":\"analytics.js\",\"version\":\"next-1.81.0\"},\"campaign\":{},\"timezone\":\"Europe/Bucharest\"},\"messageId\":\"ajs-next-1753967723966-3bdb749a-9cdf-4236-93a9-cc8c825fcdf4\",\"anonymousId\":\"86705919-0d09-422a-9cc5-25eecfc8e3bd\"},\"logs\":[],\"metrics\":[]},{\"id\":\"dd3bdb74-9a9c-4f42-b693-a9cc8c825fcd\",\"event\":{\"timestamp\":\"2025-07-31T13:15:23.963Z\",\"integrations\":{\"Google Analytics\":true,\"Intercom\":false},\"type\":\"page\",\"properties\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"is_logged_in\":false,\"viewerSessionId\":\"9a7d716e-731a-4ede-aeb3-49d258d628c9\",\"isMobile\":false,\"loomVersionNumeric\":1102,\"tempBulkTestUuid\":\"c6e9e790-e047-495b-84b7-4ec278241b7b\",\"name\":\"embed-video\"},\"name\":\"embed-video\",\"context\":{\"page\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}],\"mobile\":false,\"platform\":\"Windows\"},\"locale\":\"en-US\",\"library\":{\"name\":\"analytics.js\",\"version\":\"next-1.81.0\"},\"campaign\":{},\"timezone\":\"Europe/Bucharest\"},\"messageId\":\"ajs-next-1753967723963-43dd3bdb-749a-4cdf-8236-93a9cc8c825f\",\"anonymousId\":\"86705919-0d09-422a-9cc5-25eecfc8e3bd\"},\"logs\":[],\"metrics\":[]},{\"id\":\"2ec233b8-8775-4113-a8f7-d5307688a499\",\"event\":{\"timestamp\":\"2025-08-01T08:02:39.840Z\",\"integrations\":{\"Google Analytics\":true,\"Intercom\":false},\"event\":\"Video Player MP4 Requested\",\"type\":\"track\",\"properties\":{\"videoId\":\"3d87-eb98\",\"userAnonId\":\"74ed85b5e4b3478098916ce01f384954\",\"currentTime\":0,\"is_logged_in\":false,\"isMobile\":false,\"loomVersionNumeric\":1164,\"tempBulkTestUuid\":\"056bad77-7ba1-4dbc-864f-431a55d28028\",\"ajsId\":\"\\\"86705919-0d09-422a-9cc5-25eecfc8e3bd\\\"\"},\"context\":{\"page\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}],\"mobile\":false,\"platform\":\"Windows\"},\"locale\":\"en-US\",\"library\":{\"name\":\"analytics.js\",\"version\":\"next-1.81.0\"},\"campaign\":{},\"timezone\":\"Europe/Bucharest\"},\"messageId\":\"ajs-next-1754035359840-912ec233-b887-45a1-9368-f7d5307688a4\",\"anonymousId\":\"86705919-0d09-422a-9cc5-25eecfc8e3bd\"},\"logs\":[{\"level\":\"debug\",\"message\":\"Dispatching\",\"time\":\"2025-08-01T08:02:39.840Z\"},{\"level\":\"debug\",\"message\":\"plugin\",\"time\":\"2025-08-01T08:02:39.840Z\",\"extras\":{\"plugin\":\"Page Enrichment\"}},{\"level\":\"debug\",\"message\":\"plugin\",\"time\":\"2025-08-01T08:02:39.841Z\",\"extras\":{\"plugin\":\"Schema Filter\"}},{\"level\":\"debug\",\"message\":\"plugin\",\"time\":\"2025-08-01T08:02:39.847Z\",\"extras\":{\"plugin\":\"Segment.io\"}},{\"level\":\"error\",\"message\":\"Error sending event\",\"time\":\"2025-08-01T08:02:39.927Z\",\"extras\":{}},{\"level\":\"debug\",\"message\":\"Delivered\",\"time\":\"2025-08-01T08:02:39.927Z\",\"extras\":{\"timestamp\":\"2025-08-01T08:02:39.840Z\",\"integrations\":{\"Google Analytics\":true,\"Intercom\":false},\"event\":\"Video Player MP4 Requested\",\"type\":\"track\",\"properties\":{\"videoId\":\"3d87-eb98\",\"userAnonId\":\"74ed85b5e4b3478098916ce01f384954\",\"currentTime\":0,\"is_logged_in\":false,\"isMobile\":false,\"loomVersionNumeric\":1164,\"tempBulkTestUuid\":\"056bad77-7ba1-4dbc-864f-431a55d28028\",\"ajsId\":\"\\\"86705919-0d09-422a-9cc5-25eecfc8e3bd\\\"\"},\"context\":{\"page\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}],\"mobile\":false,\"platform\":\"Windows\"},\"locale\":\"en-US\",\"library\":{\"name\":\"analytics.js\",\"version\":\"next-1.81.0\"},\"campaign\":{},\"timezone\":\"Europe/Bucharest\"},\"messageId\":\"ajs-next-1754035359840-912ec233-b887-45a1-9368-f7d5307688a4\",\"anonymousId\":\"86705919-0d09-422a-9cc5-25eecfc8e3bd\"}}],\"metrics\":[{\"metric\":\"analytics_js.invoke\",\"value\":1,\"tags\":[\"track\"],\"type\":\"counter\",\"timestamp\":1754035359840},{\"metric\":\"message_dispatched\",\"value\":1,\"tags\":[],\"type\":\"counter\",\"timestamp\":1754035359840},{\"metric\":\"plugin_time\",\"value\":1,\"tags\":[\"plugin:Page Enrichment\"],\"type\":\"gauge\",\"timestamp\":1754035359841},{\"metric\":\"plugin_time\",\"value\":0,\"tags\":[\"plugin:Schema Filter\"],\"type\":\"gauge\",\"timestamp\":1754035359841},{\"metric\":\"plugin_time\",\"value\":80,\"tags\":[\"plugin:Segment.io\"],\"type\":\"gauge\",\"timestamp\":1754035359927},{\"metric\":\"message_delivered\",\"value\":1,\"tags\":[],\"type\":\"counter\",\"timestamp\":1754035359927},{\"metric\":\"delivered\",\"value\":87,\"tags\":[],\"type\":\"gauge\",\"timestamp\":1754035359927}]},{\"id\":\"f5912ec2-33b8-4775-a113-68f7d5307688\",\"event\":{\"timestamp\":\"2025-08-01T08:02:39.837Z\",\"integrations\":{\"Google Analytics\":true,\"Intercom\":false},\"type\":\"page\",\"properties\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"is_logged_in\":false,\"viewerSessionId\":\"21b8dd5b-0b34-489b-910d-3c3d8e21d8c3\",\"isMobile\":false,\"loomVersionNumeric\":1164,\"tempBulkTestUuid\":\"b13f8f3d-73b6-4451-93f7-c7fe85486056\",\"name\":\"embed-video\"},\"name\":\"embed-video\",\"context\":{\"page\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}],\"mobile\":false,\"platform\":\"Windows\"},\"locale\":\"en-US\",\"library\":{\"name\":\"analytics.js\",\"version\":\"next-1.81.0\"},\"campaign\":{},\"timezone\":\"Europe/Bucharest\"},\"messageId\":\"ajs-next-1754035359837-faf5912e-c233-4887-b5a1-1368f7d53076\",\"anonymousId\":\"86705919-0d09-422a-9cc5-25eecfc8e3bd\"},\"logs\":[{\"level\":\"debug\",\"message\":\"Dispatching\",\"time\":\"2025-08-01T08:02:39.838Z\"},{\"level\":\"debug\",\"message\":\"plugin\",\"time\":\"2025-08-01T08:02:39.838Z\",\"extras\":{\"plugin\":\"Page Enrichment\"}},{\"level\":\"debug\",\"message\":\"plugin\",\"time\":\"2025-08-01T08:02:39.839Z\",\"extras\":{\"plugin\":\"Schema Filter\"}},{\"level\":\"debug\",\"message\":\"plugin\",\"time\":\"2025-08-01T08:02:39.844Z\",\"extras\":{\"plugin\":\"Segment.io\"}},{\"level\":\"error\",\"message\":\"Error sending event\",\"time\":\"2025-08-01T08:02:39.927Z\",\"extras\":{}},{\"level\":\"debug\",\"message\":\"Delivered\",\"time\":\"2025-08-01T08:02:39.927Z\",\"extras\":{\"timestamp\":\"2025-08-01T08:02:39.837Z\",\"integrations\":{\"Google Analytics\":true,\"Intercom\":false},\"type\":\"page\",\"properties\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"is_logged_in\":false,\"viewerSessionId\":\"21b8dd5b-0b34-489b-910d-3c3d8e21d8c3\",\"isMobile\":false,\"loomVersionNumeric\":1164,\"tempBulkTestUuid\":\"b13f8f3d-73b6-4451-93f7-c7fe85486056\",\"name\":\"embed-video\"},\"name\":\"embed-video\",\"context\":{\"page\":{\"path\":\"/embed/2bda7ee0476f48fa9d0095ac8cb31d1e\",\"referrer\":\"https://reqres.in/\",\"search\":\"?sid=28db1883-d0e3-4001-af5e-0de55177bd91\",\"title\":\"ReqRes – Mock API & Custom Endpoints - 10 July 2025\",\"url\":\"https://www.loom.com/embed/2bda7ee0476f48fa9d0095ac8cb31d1e?sid=28db1883-d0e3-4001-af5e-0de55177bd91\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}],\"mobile\":false,\"platform\":\"Windows\"},\"locale\":\"en-US\",\"library\":{\"name\":\"analytics.js\",\"version\":\"next-1.81.0\"},\"campaign\":{},\"timezone\":\"Europe/Bucharest\"},\"messageId\":\"ajs-next-1754035359837-faf5912e-c233-4887-b5a1-1368f7d53076\",\"anonymousId\":\"86705919-0d09-422a-9cc5-25eecfc8e3bd\"}}],\"metrics\":[{\"metric\":\"analytics_js.invoke\",\"value\":1,\"tags\":[\"page\"],\"type\":\"counter\",\"timestamp\":1754035359838},{\"metric\":\"message_dispatched\",\"value\":1,\"tags\":[],\"type\":\"counter\",\"timestamp\":1754035359838},{\"metric\":\"plugin_time\",\"value\":1,\"tags\":[\"plugin:Page Enrichment\"],\"type\":\"gauge\",\"timestamp\":1754035359839},{\"metric\":\"plugin_time\",\"value\":0,\"tags\":[\"plugin:Schema Filter\"],\"type\":\"gauge\",\"timestamp\":1754035359840},{\"metric\":\"plugin_time\",\"value\":83,\"tags\":[\"plugin:Segment.io\"],\"type\":\"gauge\",\"timestamp\":1754035359927},{\"metric\":\"message_delivered\",\"value\":1,\"tags\":[],\"type\":\"counter\",\"timestamp\":1754035359927},{\"metric\":\"delivered\",\"value\":89,\"tags\":[],\"type\":\"gauge\",\"timestamp\":1754035359927}]}]"
+        },
+        {
+          "name": "persisted-queue:v1:rggRFsCK29LOKVGyTLpt9xoXVhNNXaP6:dest-Segment.io:seen",
+          "value": "{\"4dedb08f-b98f-403a-852c-39e3fa7a2c5b\":1,\"b08fb98f-403a-452c-b9e3-fa7a2c5b86e8\":1,\"a82dd7f9-71d1-4d4a-87ea-df056132b79d\":1,\"d7f971d1-cd4a-47ea-9f05-6132b79d7577\":1,\"98ccf4fc-7486-45b6-8ab0-1139bcdf58cc\":1,\"e35c98cc-f4fc-4486-85b6-8ab01139bcdf\":1,\"4c02eaeb-bc3a-4a83-a8d6-818f17d2839d\":1,\"c5004c02-eaeb-4c3a-ba83-a8d6818f17d2\":1,\"db749a9c-df42-4693-a9cc-8c825fcdf422\":1,\"dd3bdb74-9a9c-4f42-b693-a9cc8c825fcd\":1,\"2ec233b8-8775-4113-a8f7-d5307688a499\":1,\"f5912ec2-33b8-4775-a113-68f7d5307688\":1}"
+        },
+        {
+          "name": "awc.session.expiry",
+          "value": "1754037159056"
+        },
+        {
+          "name": "ajs_anonymous_id",
+          "value": "\"86705919-0d09-422a-9cc5-25eecfc8e3bd\""
+        },
+        {
+          "name": "ajs_user_id",
+          "value": "null"
+        }
+      ]
+    },
+    {
+      "origin": "https://j17lt.csb.app",
+      "localStorage": [
+        {
+          "name": "__test__",
+          "value": "\ud800"
+        }
+      ]
+    }
+  ]
+}

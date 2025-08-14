@@ -1,0 +1,202 @@
+{
+  "cookies": [
+    {
+      "name": "__cf_bm",
+      "value": "qu_r3mNnI5Wf0_3mUkNW5jYP.mVj_ZvYKN9qBYjiO8Q-1753966796-1.0.1.1-R1_Mk3ok9meHtCXzuOpixbDQG8EpB75a8aZW9fbBqjCuo0hC29s1acckM6MnW7hxXQkAJmcnljgpW2DaF9IWd92HZdxdkKsFocPnijEhl28",
+      "domain": ".codesandbox.io",
+      "path": "/",
+      "expires": 1753968596.509928,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_cfuvid",
+      "value": "QJMRG6qbQxtzxc4xLsme1i.11rh1LJOYygudjhbLQFU-1753966796869-0.0.1.1-604800000",
+      "domain": ".codesandbox.io",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "loom_anon_comment",
+      "value": "47dcba756ef74aa380ffa5d2b3e5f80e",
+      "domain": ".loom.com",
+      "path": "/",
+      "expires": 1788526796.727705,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://reqres.in",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "ajs_anonymous_id",
+      "value": "%225a0232b1-f5a4-4164-900e-0774e7c644d5%22",
+      "domain": ".loom.com",
+      "path": "/",
+      "expires": 1788526796.727757,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://reqres.in",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "loom_referral_video",
+      "value": "2bda7ee0476f48fa9d0095ac8cb31d1e",
+      "domain": ".www.loom.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://reqres.in",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "_gid",
+      "value": "GA1.2.242292666.1753966797",
+      "domain": ".reqres.in",
+      "path": "/",
+      "expires": 1754053196,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gat",
+      "value": "1",
+      "domain": ".reqres.in",
+      "path": "/",
+      "expires": 1753966856,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gat_gtag_UA_174008107_1",
+      "value": "1",
+      "domain": ".reqres.in",
+      "path": "/",
+      "expires": 1753966856,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cf_clearance",
+      "value": "o9Ld2yMHxBTVivdpqZGxw0y0SvHUSm1XgqxqIkrEJfQ-1753966797-1.2.1.1-Er6LXq97Z8GAMSxhR.FDcOl26hny5QClMXDn8cFGH_kRePtAuzrd5H0B0Kw.p5vdy7JpurIthmllBJOZi0eJvxCxISW9TXKDi8c9n698epVbAp49_Jb1Ernuu_rNIyEv14At4cPl9ES9TUgNUrS9MpYRnzQtpTZvoUyTXCHlNk4MZ89fGWsv_LNHcpkSEmgpia7Bf9gn7deOg66G4GugnY7n88y3FIbgKIj3FPYszcE",
+      "domain": ".codesandbox.io",
+      "path": "/",
+      "expires": 1785502797.065296,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://reqres.in",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "_ga_CESXN06JTW",
+      "value": "GS2.1.s1753966798$o1$g0$t1753966798$j60$l0$h0",
+      "domain": ".reqres.in",
+      "path": "/",
+      "expires": 1788526798.310395,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.73135509.1753966797",
+      "domain": ".reqres.in",
+      "path": "/",
+      "expires": 1788526798.310657,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_WSM10MMEKC",
+      "value": "GS2.2.s1753966798$o1$g0$t1753966798$j60$l0$h0",
+      "domain": ".reqres.in",
+      "path": "/",
+      "expires": 1788526798.349106,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://reqres.in",
+      "localStorage": [
+        {
+          "name": "authToken",
+          "value": "QpwL5tke4Pnpja7X4"
+        },
+        {
+          "name": "userEmail",
+          "value": "eve.holt@reqres.in"
+        },
+        {
+          "name": "loginTime",
+          "value": "2025-07-31T12:59:58.436Z"
+        }
+      ]
+    },
+    {
+      "origin": "https://codesandbox.io",
+      "localStorage": [
+        {
+          "name": "AMP_unsent_a205ed9b06",
+          "value": "[{\"device_id\":\"e68ffbcf-dcf9-4bec-9567-02e3828a6ce1\",\"session_id\":1753966796865,\"time\":1753966796865,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"3a5567bb-c17d-4363-b936-45cb8e07595f\",\"event_type\":\"session_start\",\"event_id\":0,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"},{\"device_id\":\"e68ffbcf-dcf9-4bec-9567-02e3828a6ce1\",\"session_id\":1753966796865,\"time\":1753966796890,\"app_version\":\"PROD-1750244190-f5d9afd5a\",\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"0592fe83-bea4-48c7-a6c0-e7eefa06a997\",\"event_type\":\"$identify\",\"user_properties\":{\"$setOnce\":{\"signed_in\":false}},\"event_id\":1,\"library\":\"amplitude-ts/2.2.0\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.5 Safari/537.36\"}]"
+        },
+        {
+          "name": "__test__",
+          "value": "\ud800"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.loom.com",
+      "localStorage": [
+        {
+          "name": "colorTheme",
+          "value": "\"color-refreshed\""
+        },
+        {
+          "name": "awc.session.expiry",
+          "value": "1753968597862"
+        },
+        {
+          "name": "ajs_anonymous_id",
+          "value": "\"5a0232b1-f5a4-4164-900e-0774e7c644d5\""
+        },
+        {
+          "name": "awc.session.id",
+          "value": "1753966797862"
+        },
+        {
+          "name": "viewer_session_data",
+          "value": "{\"lastUpdatedTimestamp\":1753966797647,\"sessionId\":\"f36e3f60-1d30-46cd-a069-6c8a2d49710c\"}"
+        }
+      ]
+    },
+    {
+      "origin": "https://j17lt.csb.app",
+      "localStorage": [
+        {
+          "name": "__test__",
+          "value": "\ud800"
+        },
+        {
+          "name": "running",
+          "value": "1753966798514"
+        }
+      ]
+    }
+  ]
+}
